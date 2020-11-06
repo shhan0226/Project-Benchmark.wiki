@@ -7,7 +7,7 @@
 
 <br>
 
-![fig1](https://github.com/shhan0226/Project-Benchmark/blob/master/img/fig1.png)
+![fig1](https://raw.githubusercontent.com/shhan0226/Project-Benchmark/master/img/fig1.png)
 
 ## Specification check command
 
