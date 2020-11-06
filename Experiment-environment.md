@@ -4,6 +4,7 @@
 - 성능 평가 앞서서 Computer의 사양(Spec) 확인이 요구된다. <br>
 - "Computer"는 linux OS가 설치된 Server, Personal computer, Virtual machine, Instance 등을 의미로 정리한다.
 - 성능 평가는 "Computer"에서 이루어질 예정이다.
+- 성능 평가의 주요 확인 내용은 Computer의 계산 능력이며, 벤치마크 프로그램이 제공하는 도구를 이용하여 측정할 예정이다.
 
 ![image](https://user-images.githubusercontent.com/57717799/98338600-c2573d80-204d-11eb-93d2-462e7a838a4e.png)
 
