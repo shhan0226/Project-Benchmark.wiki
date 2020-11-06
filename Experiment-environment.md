@@ -5,9 +5,10 @@
 - "Computer"는 linux OS가 설치된 Server, Personal computer, Virtual machine, Instance 등을 의미로 정리한다.
 - 성능 평가는 "Computer"에서 이루어질 예정이다.
 
-<br>
+![image](https://user-images.githubusercontent.com/57717799/98338600-c2573d80-204d-11eb-93d2-462e7a838a4e.png)
 
-![fig1](https://raw.githubusercontent.com/shhan0226/Project-Benchmark/master/img/fig1.png)
+
+<br>
 
 ## Specification check command
 
